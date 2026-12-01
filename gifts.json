@@ -22,5 +22,13 @@
     "price": 1670,
     "link": "https://t.me/starsgram_nft_bot?startapp=gift_XmasStocking-118624",
     "sold": false
+  },
+  {
+    "id": "g1796124442259",
+    "name": "Eternal Candle",
+    "url": "https://storage.googleapis.com/starsgram/gifts/EternalCandle-9406.webp",
+    "price": 1000,
+    "link": "https://t.me/starsgram_nft_bot?startapp=gift_EternalCandle-9406",
+    "sold": false
   }
 ]
